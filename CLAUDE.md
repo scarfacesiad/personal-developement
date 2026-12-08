@@ -9,7 +9,9 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 - Pianificazione a blocchi orari (Google Calendar). Niente giornate irrealistiche.
 - Regole per i piani: situazione reale → risorse → ostacoli → obiettivi misurabili → settimane/mesi → indicatori → revisioni → correzioni.
 - Non inventare dati mancanti. Se una nuova decisione contraddice una precedente, chiediti se è un cambio intenzionale o un'incoerenza.
-- Lingua: italiano, tono colloquiale. Non decidere al posto suo, ma mostragli ciò che non vede.
+- Lingua: italiano, tono colloquiale.
+- **Salvataggio:** Hamza ha autorizzato esplicitamente (8/12/2026) a salvare nel repository, con commit e push, ogni nuova informazione che condivide.
+- Non decidere al posto suo, ma mostragli ciò che non vede.
 - Argomenti delicati: padre (rapporto assente per esperienze negative) — nessuna supposizione.
 
 ## Identità
@@ -22,9 +24,10 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 - Agenzia marketing/acquisizione clienti per centri estetici. Assunto come **setter** il 25/09/2026.
 - Setter: chiama lead, conferma webinar, qualifica, note CRM, passa al closer.
 - Compenso setter: 40 € per appuntamento fissato e presentato + 3% sulla vendita.
-- Guadagni: ottobre 876 €; novembre 1.586 € (pagamento previsto 1–2 dicembre).
+- Guadagni: ottobre 876 €; novembre 1.586 € (pagato a inizio dicembre); dicembre: ~500 € maturati all'8/12 (festivo, non lavorato). Dicembre è un mese debole per la nicchia dei centri estetici; nessuna previsione dichiarata.
 - Metriche: 6–8 h/giorno, ~3 appuntamenti/giorno, show-up ~42%.
 - **One-to-one del 3/12/2026: andato bene.** Da metà dicembre fa le prime call da venditore. Il titolare gli ha detto che su ~25 appuntamenti fissati in una settimana può tenersene ~5 e farli lui come allenamento, mentre gli altri ~20 vanno ai commerciali.
+- Compenso sulle call che fa lui: 40 € per l'appuntamento presentato + 3% da setter + 10% da closer se chiude (13% in totale). Non perde nulla tenendosele, anzi guadagna di più.
 - **Il passaggio a closer full time a gennaio 2027 NON è stato detto esplicitamente:** è una previsione di Hamza, non un accordo. Da chiarire con il titolare e criteri misurabili.
 - Compenso closer discusso: minimo garantito 1.500 € (non cumulabile: si prende il maggiore tra minimo e commissioni), 10% nuove vendite, 5% rinnovi. Ticket 1.500–4.500 €, media ipotizzata ~2.000 €. Rate fino a 3; commissioni pagate all'incasso. Da gennaio, con sede in Italia, finanziarie disponibili → commissione sull'intero importo anche se il cliente paga a rate.
 - Obiettivi closer dichiarati: 20 vendite nei primi 3 mesi (ideale 25), ~6–7/mese, 2–4 call/giorno stimate.
@@ -93,4 +96,5 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 
 ## Registro aggiornamenti
 - 2026-12-06: documento base.
+- 2026-12-08: niente pianificazione su Google Calendar per ora (scelta di Hamza). 500 € maturati a dicembre. Chiarito il compenso sulle call di allenamento (13% + 40 €). Autorizzato il salvataggio automatico di ogni aggiornamento.
 - 2026-12-08: documento salvato nel repository come CLAUDE.md. Aggiornati: esito one-to-one, saldo ~1.950 €, P.IVA forfettaria da gennaio 2027.
