@@ -60,7 +60,7 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 - Autovalutazione ostacoli: motivazione immediata scarsa 8/10, bassa energia 7/10, mancanza obiettivi intermedi 4/10.
 
 ## Fisico
-- Storico: 2022 ~95 kg → 2023 ~80 kg (periodo di forma migliore) → ~96 → ~86 → mar 2026 ~100 → 28/03 102 → 11/07 106 → 02/08 104 → 03/09 103 → nov 2026 ~106 kg.
+- Storico: 2022 ~95 kg → 2023 ~80 kg (periodo di forma migliore) → ~96 → ~86 → mar 2026 ~100 → 28/03 102 → 11/07 106 → 02/08 104 → 03/09 103 → nov 2026 ~106 kg → **8/12/2026: 105 kg** (punto di partenza ufficiale della roadmap).
 - **Obiettivo: 80 kg entro il 13/06/2027** (priorità "balanced"). Fisico muscoloso e definito.
 - Storicamente 5–6 allenamenti/settimana, soprattutto pesi. Nov 2026: solo 4–5 allenamenti in 30 giorni (auto guasta, amico incostante).
 - Alimentazione: preferirebbe 2 pasti/giorno; in realtà 3 pasti + spuntini, cibo poco sano, mangia fino a sazietà. Cucinano/comprano i genitori → vuole indicazioni su porzioni e scelte con quello che c'è in casa. Non gli piacciono minestrone e piselli. Bevande: disposto a limitarsi ad acqua e caffè.
@@ -92,9 +92,9 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 ## Punti aperti / incoerenze da chiarire
 - Conferma esplicita del passaggio a closer a gennaio e dei criteri per ottenerlo.
 - Coerenza numeri closer: 6–7 vendite/mese × ~200 € di commissione ≈ 1.300 € → sotto il minimo garantito e lontano da 2.500 € netti. Per 2.500 € servono ~12–13 vendite/mese a 2.000 € di ticket (più se "netti" implica tasse/contributi). Con il forfettario il netto è inferiore al lordo (stima indicativa: ~75–80% del lordo, da verificare col commercialista), quindi servono ~15–16 vendite/mese.
-- Peso: 106 → 80 kg in ~27 settimane = ~0,95 kg/settimana: possibile partendo da 106 ma aggressivo; da monitorare settimanalmente.
+- Peso: 105 → 80 kg dall'8/12/2026 al 13/06/2027 (~26,5 settimane) = ~0,95 kg/settimana: aggressivo per una priorità "balanced". Checkpoint (media settimanale): 31/12 ≤ 102 · 31/01 ≤ 98 · 28/02 ≤ 94,5 · 31/03 ≤ 90,5 · 30/04 ≤ 86,5 · 31/05 ≤ 82 · 13/06 80. Se a fine gennaio la media è > 100 kg, rivedere obiettivo o approccio.
 
 ## Registro aggiornamenti
 - 2026-12-06: documento base.
-- 2026-12-08: niente pianificazione su Google Calendar per ora (scelta di Hamza). 500 € maturati a dicembre. Chiarito il compenso sulle call di allenamento (13% + 40 €). Autorizzato il salvataggio automatico di ogni aggiornamento.
+- 2026-12-08: niente pianificazione su Google Calendar per ora (scelta di Hamza). 500 € maturati a dicembre. Chiarito il compenso sulle call di allenamento (13% + 40 €). Autorizzato il salvataggio automatico di ogni aggiornamento. Peso 105 kg.
 - 2026-12-08: documento salvato nel repository come CLAUDE.md. Aggiornati: esito one-to-one, saldo ~1.950 €, P.IVA forfettaria da gennaio 2027.
