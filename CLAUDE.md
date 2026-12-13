@@ -81,6 +81,7 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 - Kia Venga 2010 diesel (1.3/1.4 CRDi), ~302.000 km. Grave perdita di potenza nonostante filtri e olio cambiati; il meccanico la considera quasi a fine vita.
 - Sostituzione: entro ~50 km da Udine, budget ≤ ~3.000 € prima della permuta, permuta Kia + differenza, intestata a lui, > 20.000 km/anno. Diesel affidabile preferito, benzina ok se conviene. Canali: concessionari, rivenditori, privati, auto con piccoli difetti riparabili.
 - L'auto incide su palestra, autonomia, vita sociale: priorità.
+- 13/12/2026: ancora senza auto. Weekend passato chiuso in casa, annoiato, solo telefono e PC → irritabilità e una specie di crollo emotivo. Per lui il weekend serve a staccare dopo una settimana di lavoro e poco sonno; senza auto non ci riesce.
 
 ## Roadmap al 13/06/2027 (definita il 2/12/2026, priorità "balanced")
 - Lavoro/soldi: diventare closer, competenze solide, ≥ 2.500 € netti/mese (ideale 3.000).
@@ -96,5 +97,6 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 
 ## Registro aggiornamenti
 - 2026-12-06: documento base.
+- 2026-12-13 (notte tra domenica e lunedì, ore 00:47): weekend di isolamento per mancanza di auto, "mental breakdown" e irritabilità. Sonno sempre 02:00–02:30 → 08:00–08:30.
 - 2026-12-08: niente pianificazione su Google Calendar per ora (scelta di Hamza). 500 € maturati a dicembre. Chiarito il compenso sulle call di allenamento (13% + 40 €). Autorizzato il salvataggio automatico di ogni aggiornamento. Peso 105 kg.
 - 2026-12-08: documento salvato nel repository come CLAUDE.md. Aggiornati: esito one-to-one, saldo ~1.950 €, P.IVA forfettaria da gennaio 2027.
