@@ -58,7 +58,7 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 - Sera: PlayStation/serie dalle 20:00 fino a 00:00–01:00. Sonno 02:00–02:30.
 - Telefono: 10 h 19 min/giorno, 72 h/settimana, 46 h social (64%) — TikTok, Instagram, WhatsApp.
 - 17/12/2026 (ore 02:38): ancora a letto verso le 02:30 ogni notte. Riconosce il sonno come la radice di tutto: stanchezza → lavora peggio → recupera lavorando di più → niente allenamento → scrolla → niente lettura/formazione. Meccanismo: "ancora un po'" a PlayStation/telefono, non si accorge dell'orario. Eccezioni che accetta: eventi UFC, serate occasionali.
-- **Regole sonno proposte il 17/12/2026 (da confermare):** sveglia fissa 08:00 tutti i giorni (weekend max 09:00); orario di letto a scalare (sett. 1 ≤ 01:00, sett. 2 ≤ 00:30, poi ≤ 00:00); allarme 45 min prima = stop PlayStation; blocco automatico app social dopo l'orario; telefono in carica fuori dalla camera + sveglia normale; max 1 eccezione a settimana decisa in anticipo; ogni mattina annotare ora di letto. KPI: ≥ 5 notti su 7 entro l'orario.
+- **Regole sonno confermate il 17/12/2026 (in vigore da subito):** sveglia fissa 08:00 tutti i giorni (weekend max 09:00); orario di letto a scalare (sett. 1 ≤ 01:00, sett. 2 ≤ 00:30, poi ≤ 00:00); allarme 45 min prima = stop PlayStation; blocco automatico app social dopo l'orario; telefono in carica fuori dalla camera + sveglia normale; max 1 eccezione a settimana decisa in anticipo; ogni mattina annotare ora di letto. KPI: ≥ 5 notti su 7 entro l'orario.
 - Autovalutazione ostacoli: motivazione immediata scarsa 8/10, bassa energia 7/10, mancanza obiettivi intermedi 4/10.
 
 ## Fisico
@@ -102,4 +102,4 @@ Documento di riferimento (versione base: 6 dicembre 2026). Va letto all'inizio d
 - 2026-12-08: niente pianificazione su Google Calendar per ora (scelta di Hamza). 500 € maturati a dicembre. Chiarito il compenso sulle call di allenamento (13% + 40 €). Autorizzato il salvataggio automatico di ogni aggiornamento. Peso 105 kg.
 - 2026-12-08: documento salvato nel repository come CLAUDE.md. Aggiornati: esito one-to-one, saldo ~1.950 €, P.IVA forfettaria da gennaio 2027.
 - 2026-12-13 (notte tra domenica e lunedì, ore 00:47): weekend di isolamento per mancanza di auto, "mental breakdown" e irritabilità. Sonno sempre 02:00–02:30 → 08:00–08:30.
-- 2026-12-17: chiede regole per il sonno (sempre a letto verso le 02:30). Proposte regole a scalare, da confermare.
+- 2026-12-17: chiede regole per il sonno (sempre a letto verso le 02:30). Regole a scalare confermate da Hamza: si parte da subito.
